@@ -7,24 +7,24 @@ class Parse < Formula
   on_macos do
     on_arm do
       url "https://parse.leefast.com/downloads/parse-darwin-arm64", using: :nounzip
-      sha256 "51cb61f98178b4d7257c8781d2cc9312cf8e83ef11a800ae104fb21bc20acfdb"
+      sha256 "853a715fbea71ce773eb8632b62cfdd891b49b48bbf41a9e6b38bc19b1e378f9"
     end
 
     on_intel do
       url "https://parse.leefast.com/downloads/parse-darwin-amd64", using: :nounzip
-      sha256 "8ff112075826ddf5aaac7d74ef122c66b31bae0932b0d0fac994c4a2536e0598"
+      sha256 "223559d89f7761c5fbab5b60586a754374c05787bc780cd13e156e9bc7d87668"
     end
   end
 
   on_linux do
     on_arm do
       url "https://parse.leefast.com/downloads/parse-linux-arm64", using: :nounzip
-      sha256 "9cf2b9abac72b9e7b3f6deda556ffe4ecefd1855f00466c098802bc26ebc62e5"
+      sha256 "eaf1f86fba7adafe6833940018cf07db7502e4d072ed7865f2d5b7682b6fa205"
     end
 
     on_intel do
       url "https://parse.leefast.com/downloads/parse-linux-amd64", using: :nounzip
-      sha256 "37d03cd058efcfa511b545b395e73757ce35a3ca20197f270282687c076af34c"
+      sha256 "067213243f54cd9294b60cb0509ccc34f915a2b00419f7a0e49b4ff81fbfa319"
     end
   end
 
