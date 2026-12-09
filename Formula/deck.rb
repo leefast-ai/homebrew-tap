@@ -7,24 +7,24 @@ class Deck < Formula
   on_macos do
     on_arm do
       url "https://deck.leefast.com/api/v1/cli/downloads/deck-darwin-arm64", using: :nounzip
-      sha256 "f78448a54ff86e61524c3ca908b8f9ffc1d89eb80a19b6b988e5e5b8700c32ec"
+      sha256 "fa1292982a6acc33f0064b50410139c9b263075469dd43474b61834d3e95ab9f"
     end
 
     on_intel do
       url "https://deck.leefast.com/api/v1/cli/downloads/deck-darwin-amd64", using: :nounzip
-      sha256 "357c27d9a0ec3bf3a254a20f3921fdffd4f03cd061e66a5d15e4150c27c8127e"
+      sha256 "5436adf9f35b4d50cbd0e5916c2398aa6f4685675532994f57d676f653ae4da4"
     end
   end
 
   on_linux do
     on_arm do
       url "https://deck.leefast.com/api/v1/cli/downloads/deck-linux-arm64", using: :nounzip
-      sha256 "527c90591a41ff1069308f5bebec0c422d384f695cbc194bcba97db95674ac12"
+      sha256 "85fbb22d26a0970cb4c9e60cfc0749fe852df049d244ad13551cd8955f706356"
     end
 
     on_intel do
       url "https://deck.leefast.com/api/v1/cli/downloads/deck-linux-amd64", using: :nounzip
-      sha256 "97b86f9f113fd50e9276cb2f322a7be5df0e9edc143298ee24ff71a08af75ef0"
+      sha256 "9dfd17f8a9d0228b7811709d9afad4e29cd573886d194d59873ffa7518fc9270"
     end
   end
 

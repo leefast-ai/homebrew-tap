@@ -7,24 +7,24 @@ class Snap < Formula
   on_macos do
     on_arm do
       url "https://snap.leefast.com/api/v1/cli/downloads/snap-darwin-arm64", using: :nounzip
-      sha256 "88589f113d3c10f58f87edaaef22d9ca9928fae62380b2fce47d0e3209826a67"
+      sha256 "f42d7c76c27a4a56fb0dc3a20e3c4cef36c665ba8a733e92499b309c70997ded"
     end
 
     on_intel do
       url "https://snap.leefast.com/api/v1/cli/downloads/snap-darwin-amd64", using: :nounzip
-      sha256 "2be93209c8a9e66b58e1912b92daaf8fffa5800345082d4fd339382eabe1fa77"
+      sha256 "832ffe3dd11b0e759a1102a6e96e06ad2b9989f84b7d8036ece0a0bac96f7743"
     end
   end
 
   on_linux do
     on_arm do
       url "https://snap.leefast.com/api/v1/cli/downloads/snap-linux-arm64", using: :nounzip
-      sha256 "ce979c003505c1f5914e605fe20029b97ab92b2d0658145d000183f64f8c7afb"
+      sha256 "640a3c37db6a79eb3a73874bfda852fd8be42ed555cc1839aa7ed50ef64f6a0b"
     end
 
     on_intel do
       url "https://snap.leefast.com/api/v1/cli/downloads/snap-linux-amd64", using: :nounzip
-      sha256 "f0325d33db1f0aa1de5e61d54e9bb57b5f80c33278d0664ffdf6f1667f287f5b"
+      sha256 "ad64ae6d3caec954bc6b59684aba34df82ef0258a5b01448df050029097afb85"
     end
   end
 
