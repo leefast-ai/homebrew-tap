@@ -1,6 +1,6 @@
 # Leefast Homebrew Tap (`leefast-ai/homebrew-tap`)
 
-Official Homebrew tap for the 9 single-binary [Leefast](https://leefast.com) developer CLIs on macOS (Apple Silicon & Intel) and Linux (ARM64 & x86_64).
+Official Homebrew tap for the 13 single-binary [Leefast](https://leefast.com) developer CLIs on macOS (Apple Silicon & Intel) and Linux (ARM64 & x86_64).
 
 ## Quick Start
 
@@ -22,9 +22,13 @@ brew install leefast-ai/tap/leefast-eval  # Leefast Eval prompt, skill & MCP reg
 brew install leefast-ai/tap/parse         # Leefast Parse layout-aware PDF & OCR CLI
 brew install leefast-ai/tap/launch        # Leefast Launch Go + React 19 + SQLite scaffolder
 brew install leefast-ai/tap/mox           # Leefast Mox local node runtime & E2EE relay CLI
+brew install leefast-ai/tap/leefast-audit # Leefast Audit security, SEO and GEO CLI
+brew install leefast-ai/tap/leefast-vox   # Leefast Vox transcription and dubbing CLI
+brew install leefast-ai/tap/leefast-crawl # Leefast Crawl web-to-Markdown CLI
+brew install leefast-ai/tap/leefast-pixel # Leefast Pixel image CLI
 ```
 
-Or install all 9 tools in one command:
+Or install all 13 tools in one command:
 
 ```bash
 brew install leefast-ai/tap/vela \
@@ -35,7 +39,11 @@ brew install leefast-ai/tap/vela \
   leefast-ai/tap/leefast-eval \
   leefast-ai/tap/parse \
   leefast-ai/tap/launch \
-  leefast-ai/tap/mox
+  leefast-ai/tap/mox \
+  leefast-ai/tap/leefast-audit \
+  leefast-ai/tap/leefast-vox \
+  leefast-ai/tap/leefast-crawl \
+  leefast-ai/tap/leefast-pixel
 ```
 
 > **Note on `leefast-eval`**: The binary is intentionally named `leefast-eval` to avoid colliding with the POSIX shell built-in `eval`.
@@ -53,12 +61,16 @@ brew install leefast-ai/tap/vela \
 | `parse` | `parse` | `0.1.0` | https://parse.leefast.com | https://parse.leefast.com/downloads/checksums.txt |
 | `launch` | `launch` | `0.1.0` | https://launch.leefast.com | https://launch.leefast.com/api/v1/cli/downloads/checksums.txt |
 | `mox` | `mox` | `0.1.0` | https://mox.leefast.com | https://mox.leefast.com/downloads/v0.1.0/checksums.txt |
+| `leefast-audit` | `leefast-audit` | `0.1.0` | https://audit.leefast.com | https://audit.leefast.com/downloads/checksums.txt |
+| `leefast-vox` | `leefast-vox` | `0.1.0` | https://vox.leefast.com | https://vox.leefast.com/downloads/checksums.txt |
+| `leefast-crawl` | `leefast-crawl` | `0.1.0` | https://crawl.leefast.com | https://crawl.leefast.com/downloads/checksums.txt |
+| `leefast-pixel` | `leefast-pixel` | `0.1.0` | https://pixel.leefast.com | https://pixel.leefast.com/downloads/checksums.txt |
 
 ## Upgrade & Uninstall
 
 ```bash
 brew update
-brew upgrade leefast-ai/tap/vela leefast-ai/tap/gate leefast-ai/tap/deck leefast-ai/tap/snap leefast-ai/tap/reel leefast-ai/tap/leefast-eval leefast-ai/tap/parse leefast-ai/tap/launch leefast-ai/tap/mox
+brew upgrade leefast-ai/tap/vela leefast-ai/tap/gate leefast-ai/tap/deck leefast-ai/tap/snap leefast-ai/tap/reel leefast-ai/tap/leefast-eval leefast-ai/tap/parse leefast-ai/tap/launch leefast-ai/tap/mox leefast-ai/tap/leefast-audit leefast-ai/tap/leefast-vox leefast-ai/tap/leefast-crawl leefast-ai/tap/leefast-pixel
 ```
 
 ## Publishing This Tap to GitHub
