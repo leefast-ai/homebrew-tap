@@ -7,24 +7,24 @@ class Mox < Formula
   on_macos do
     on_arm do
       url "https://mox.leefast.com/downloads/v0.1.0/mox_0.1.0_darwin_arm64.tar.gz"
-      sha256 "7650dbd256f415e53d65f14208a384473ec52bf3565312da6424efd72d1fdfbe"
+      sha256 "6a43f13c295e5143bb8f26e676851afaa1a476888a7e7bbc2ba968d0dcca9e57"
     end
 
     on_intel do
       url "https://mox.leefast.com/downloads/v0.1.0/mox_0.1.0_darwin_amd64.tar.gz"
-      sha256 "568ea8485e6947a759a0bf427ca7b52f29a6a93315188130be12728abff666de"
+      sha256 "1f8d866676ae9ce708de55297745c7c7c80f2a5e31b8fad9a8993ee1f77d5309"
     end
   end
 
   on_linux do
     on_arm do
       url "https://mox.leefast.com/downloads/v0.1.0/mox_0.1.0_linux_arm64.tar.gz"
-      sha256 "3981be6221ff28beaa7e26ce9110274b7ad9fdcdcd7da7cce885b5d7f23a916d"
+      sha256 "7e1dff521cc890dc889681ba4bf5eb23a4dff241bf5f422c610c4ff98339cd57"
     end
 
     on_intel do
       url "https://mox.leefast.com/downloads/v0.1.0/mox_0.1.0_linux_amd64.tar.gz"
-      sha256 "f1e076a20dc2af37eb69016ebbbe9c4f8f3a5818b903a1719475f07d08197b88"
+      sha256 "29ef06663bb6d88ab80d1a08be70b202012b1256ef17df230e2533610c2dc146"
     end
   end
 
