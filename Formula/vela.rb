@@ -1,30 +1,30 @@
 class Vela < Formula
   desc "CLI and local MCP server for the Vela React 19 + Tailwind CSS v4 design system"
   homepage "https://vela.leefast.com"
-  version "1.0.1"
+  version "1.0.2"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://vela.leefast.com/downloads/vela-darwin-arm64", using: :nounzip
-      sha256 "37a282c8b30151691aaa85297f05a128caf7002870033db8754844e99a0348e4"
+      sha256 "56a132ba611258420744cffd6b4218139393e8f3c94a9314105e76c798bfb33e"
     end
 
     on_intel do
       url "https://vela.leefast.com/downloads/vela-darwin-amd64", using: :nounzip
-      sha256 "840ff28531359123630d3e86112d953619eb6e4ce202dbf815ab8eb88d0aa1d0"
+      sha256 "11216587021581fcb7bb7d7cd798d7dd32b70209ebb02de8f1b3042f7b19f153"
     end
   end
 
   on_linux do
     on_arm do
       url "https://vela.leefast.com/downloads/vela-linux-arm64", using: :nounzip
-      sha256 "3d2e35f8f967ee4b589d363ecd4e01aced6739b57e44f112eb9b84dd6cb2cdc6"
+      sha256 "5d1897cf8a0f2ba8a8dad5082418c20321befcbe8d3c88f6f0641d58fafb9ecd"
     end
 
     on_intel do
       url "https://vela.leefast.com/downloads/vela-linux-amd64", using: :nounzip
-      sha256 "bb51b31c8af9eefc38ac7cd1add94c79691692f7a00e5598c2edfabab8e0df30"
+      sha256 "90d44a574dc862c5aa89b7f45c63bd87da6d668508f2e801e2cd517388998412"
     end
   end
 
