@@ -7,24 +7,24 @@ class Launch < Formula
   on_macos do
     on_arm do
       url "https://launch.leefast.com/api/v1/cli/downloads/launch-darwin-arm64", using: :nounzip
-      sha256 "1bebf4b1b110b579655e9d5e8b0531fe04d80b166fb04f706765fe4e33c30746"
+      sha256 "7d73b0b715a1c8990acf8b4f5314208fd31f531a7c15a711a5bd1648e971563e"
     end
 
     on_intel do
       url "https://launch.leefast.com/api/v1/cli/downloads/launch-darwin-amd64", using: :nounzip
-      sha256 "9fb5de13dd8366d314862a060ffb8c43d5b01aee8c826d838a01426c76b401fa"
+      sha256 "e2012608357e320ff3377771faa01eadd7e43fe916ddb8d2a56c4c59b22138ef"
     end
   end
 
   on_linux do
     on_arm do
       url "https://launch.leefast.com/api/v1/cli/downloads/launch-linux-arm64", using: :nounzip
-      sha256 "2d76bf25e977ba42db5353af42ad1634af1fe8d0d62f5055061b80d2cffed0aa"
+      sha256 "e6539fe530c0c3c3656ceca2064a92e7f5c2192ef5299dcd8c6678ebf0124c0f"
     end
 
     on_intel do
       url "https://launch.leefast.com/api/v1/cli/downloads/launch-linux-amd64", using: :nounzip
-      sha256 "0c8e2b01dc412e677e95836a2a6fd898477ddf9e2f183e2748c4cc8df5d3d247"
+      sha256 "360ecafba21e686e7a1a1379f1142f1a82396bfa2a0e02f04f07b1a7f532ebcb"
     end
   end
 

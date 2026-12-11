@@ -7,24 +7,24 @@ class LeefastEval < Formula
   on_macos do
     on_arm do
       url "https://eval.leefast.com/api/v1/cli/downloads/leefast-eval-darwin-arm64", using: :nounzip
-      sha256 "541131b1bfe13912e6f035df102e2f67580462b3a35034760da97392840fe8fa"
+      sha256 "f307f88495a4053e5db1554839e679174ad8941d949dcf90f042b7ff5fc4f912"
     end
 
     on_intel do
       url "https://eval.leefast.com/api/v1/cli/downloads/leefast-eval-darwin-amd64", using: :nounzip
-      sha256 "93cd2e76798a9c6280bc50b10416b54b7f6a1c768780f509b863cf05c773f4d7"
+      sha256 "e2d383fe72fd745e5bb27fe1287989ec6d58c72d6251ae9ca24b2d748c0a3f7e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://eval.leefast.com/api/v1/cli/downloads/leefast-eval-linux-arm64", using: :nounzip
-      sha256 "2c7091d04c4f14116f8f8e92e6730e8553914115d86ef8149f1f1420bacf9c65"
+      sha256 "f71f4b10cfaf41e6766d2114722246751d2e5d969c2a9a6cf5220d7528918082"
     end
 
     on_intel do
       url "https://eval.leefast.com/api/v1/cli/downloads/leefast-eval-linux-amd64", using: :nounzip
-      sha256 "8cf7aa874f39f771786065c1753e85f1fc55c278820cd8dd7026505a6e4aaf66"
+      sha256 "63b68b99048006a9bb42514a8b168b2769fdcedbe848288c8f2f0b6ee4cf7c9f"
     end
   end
 

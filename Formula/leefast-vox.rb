@@ -7,24 +7,24 @@ class LeefastVox < Formula
   on_macos do
     on_arm do
       url "https://vox.leefast.com/downloads/leefast-vox-darwin-arm64", using: :nounzip
-      sha256 "c19e40ae6f5fbd926ec4b7f7b08c1ef4681f41e9d7c46558efb7e06eb3ea99f3"
+      sha256 "3439529da8db0c9fe40e13610248fb59c81d247ae1532e80080bd0d80e2d596f"
     end
 
     on_intel do
       url "https://vox.leefast.com/downloads/leefast-vox-darwin-amd64", using: :nounzip
-      sha256 "636de50f8d8b45a1d9e84dfc2d4b258705bcbe4ab70bf4fc6b4a928188846b7c"
+      sha256 "6a3667c0c67da85184fae896a702207065be4ca23b1907304cb8b6ec6ae9c88e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://vox.leefast.com/downloads/leefast-vox-linux-arm64", using: :nounzip
-      sha256 "8da3dc4458f85e4afbdcea7b7c89d5db35cff1b6cc29a5408d0b87ce839aaa63"
+      sha256 "9e64716e1b5a51834a15b339da2abae8eedeb824af9cb30418c296c1caefd6a5"
     end
 
     on_intel do
       url "https://vox.leefast.com/downloads/leefast-vox-linux-amd64", using: :nounzip
-      sha256 "05464d4f66e174e625767141175b1c20eb52373cdd0466f5c9ede62d1dfebb9f"
+      sha256 "e8e928cd336c5dfb6f28e5e837e17392a008e58970e479bffb7fbc469d94542a"
     end
   end
 

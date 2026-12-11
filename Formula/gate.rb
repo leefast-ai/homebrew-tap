@@ -7,24 +7,24 @@ class Gate < Formula
   on_macos do
     on_arm do
       url "https://gate.leefast.com/api/v1/cli/downloads/gate-darwin-arm64", using: :nounzip
-      sha256 "04b7f9d55cb2add7b329b94225f21f4ad0421437cc9247b2d487db54ce6b6ef1"
+      sha256 "949d87ecd7e4ce23bbdd5e0505a4a9389fd1fce42d0f02975a7336c080e19a86"
     end
 
     on_intel do
       url "https://gate.leefast.com/api/v1/cli/downloads/gate-darwin-amd64", using: :nounzip
-      sha256 "5c205b78f4b9a121cfb58df31c833f7939ddfca996174457f8b169494c6ae2bd"
+      sha256 "6bec6d70b532469f2f8be56c27303019a98339f4cd6d3b35b3a3dee7abcff7fc"
     end
   end
 
   on_linux do
     on_arm do
       url "https://gate.leefast.com/api/v1/cli/downloads/gate-linux-arm64", using: :nounzip
-      sha256 "7663a25402739305648810921e279b02173a2a734a518b2160524fd8c7f013f4"
+      sha256 "b911ea973831fd821694eeda49e8180f148c5d0eb91e57b9aaf229abb8c06cf1"
     end
 
     on_intel do
       url "https://gate.leefast.com/api/v1/cli/downloads/gate-linux-amd64", using: :nounzip
-      sha256 "2b5d722b5e4a766bd9dd6e69aa5b3ad92e05a29513c9d81ad4b12accaa6946ce"
+      sha256 "95ccb8791d7724563b0057774ba15ce2fc5660baf9c8cf6ef611081dce467879"
     end
   end
 

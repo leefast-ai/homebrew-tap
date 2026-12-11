@@ -7,24 +7,24 @@ class LeefastPixel < Formula
   on_macos do
     on_arm do
       url "https://pixel.leefast.com/downloads/leefast-pixel-darwin-arm64", using: :nounzip
-      sha256 "a316a3f34f8f84533c675bb53af794065c744961ff63c1f2815858c208d434ff"
+      sha256 "990f9ba35c5e798e0a015b671826148361c2dafedb76e195ee872ccfb3708d64"
     end
 
     on_intel do
       url "https://pixel.leefast.com/downloads/leefast-pixel-darwin-amd64", using: :nounzip
-      sha256 "e16f5a7013d27b5eebfd7f7b589c3e35d47b3029e027be38a65244c876267baa"
+      sha256 "5a6bb8c6e9ff839fa763b3513797190ac06033374767187bbab3706bdc4d854b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://pixel.leefast.com/downloads/leefast-pixel-linux-arm64", using: :nounzip
-      sha256 "bd73c3e51b5eff9076562f70904443c5e3aa5746d5288ecee1c224b30139f21b"
+      sha256 "127c87052e6a6bf8ef9a14f3132b06c5fe2c634a8da798fcd82deb3e879cbd6f"
     end
 
     on_intel do
       url "https://pixel.leefast.com/downloads/leefast-pixel-linux-amd64", using: :nounzip
-      sha256 "5ed6073dba396c10c7df17693ae4b24690576d64a3446085a5dee65811ead3c8"
+      sha256 "877f8dec13aaf719168112c06ed505859bebec39cbd668230d2b0d769dd0ea86"
     end
   end
 
