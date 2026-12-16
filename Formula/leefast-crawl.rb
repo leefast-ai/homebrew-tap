@@ -1,30 +1,30 @@
 class LeefastCrawl < Formula
-  desc "Web-to-Markdown crawler CLI and self-host binary"
-  homepage "https://crawl.leefast.com"
+  desc "Pure Go zero-dependency CLI and local MCP server for HTML-to-Markdown and llms.txt"
+  homepage "https://github.com/leefast-ai/leefast-crawl"
   version "0.1.0"
-  license :cannot_represent
+  license "MIT"
 
   on_macos do
     on_arm do
-      url "https://crawl.leefast.com/downloads/leefast-crawl-darwin-arm64", using: :nounzip
-      sha256 "f5585bd3a8d8fa0dae6aaf8fb1548fb581359ec91856ea58eaa0ec477b3ad2ac"
+      url "https://github.com/leefast-ai/leefast-crawl/releases/download/v0.1.0/leefast-crawl-darwin-arm64", using: :nounzip
+      sha256 "b251c8d0f2aecd03d94b9605b0a1658bbfb2865d1f233d79eaf741e85b37665a"
     end
 
     on_intel do
-      url "https://crawl.leefast.com/downloads/leefast-crawl-darwin-amd64", using: :nounzip
-      sha256 "e148aea7877f7445d2a9628adb16448ae3b6e1508ff4f4cc6948a1c5eae55a9f"
+      url "https://github.com/leefast-ai/leefast-crawl/releases/download/v0.1.0/leefast-crawl-darwin-amd64", using: :nounzip
+      sha256 "c35c393eb9293d56866d3136fea42aab2d016fc2e25590f5dfb1eecbfe6bd51d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://crawl.leefast.com/downloads/leefast-crawl-linux-arm64", using: :nounzip
-      sha256 "d7c6d344d791e27dc9c0d82ba21541c92bccda0306bafa6e4abc3683e01134d4"
+      url "https://github.com/leefast-ai/leefast-crawl/releases/download/v0.1.0/leefast-crawl-linux-arm64", using: :nounzip
+      sha256 "eb92bc17648e69dd642b017e3e751004069b9bedc53cf3b8944530c1cb37e71a"
     end
 
     on_intel do
-      url "https://crawl.leefast.com/downloads/leefast-crawl-linux-amd64", using: :nounzip
-      sha256 "d7f2a62c1e7eff70519ac3bb76e113ee0af70b4dbd5301a105d231280207f528"
+      url "https://github.com/leefast-ai/leefast-crawl/releases/download/v0.1.0/leefast-crawl-linux-amd64", using: :nounzip
+      sha256 "732fdf7ad8c7851befe9953b14e86083f63fabd2f0237c27759b8738a8891889"
     end
   end
 
